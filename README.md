@@ -31,7 +31,7 @@ Resource review, 8 December 2026.
 - [MleanCoP](https://jens-otten.de/provers.html) — Select the modal connection prover from the author's directory and record the modal logic of the input.
 - [ileanCoP](https://jens-otten.de/provers.html) — Use the intuitionistic connection prover for a problem whose proof depends on constructive consequence.
 - [nanoCoP](https://jens-otten.de/provers.html) — Find the non-clausal connection prover and compare its input representation with the clausal family.
-- [MetTeL2](https://staff.cs.manchester.ac.uk/~schmidt/projects/prover_gen/) — Inspect how a tableau calculus becomes a generated prover and which rule conditions the calculus assumes.
+- [MetTeL2](https://pure.manchester.ac.uk/ws/portalfiles/portal/34139316/FULL_TEXT.PDF) — Inspect how a tableau calculus becomes a generated prover and which rule conditions the calculus assumes.
 - [Prover9](https://www.cs.unm.edu/~mccune/prover9/) — Follow the first-order proof examples alongside Mace4's finite-model examples. Record which tool produced the result.
 - [CSI](https://cl-informatik.uibk.ac.at/software/csi/) — Inspect confluence problems for term rewriting and distinguish a reported result from an independently checked certificate.
 - [ELK](https://github.com/liveontologies/elk-reasoner) — Classify an OWL EL ontology and check the supported language profile before interpreting inferred subsumptions.
